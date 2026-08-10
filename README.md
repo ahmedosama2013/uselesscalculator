@@ -11,3 +11,5 @@
 - **Recent Calculation History:** Saves your recent pointless calculations locally so you can review or clear your conversion history anytime.
 
 Made By : ahmedosama2013b@gmail.com
+
+Link : https://ahmedosama2013.github.io/uselesscalculator/
