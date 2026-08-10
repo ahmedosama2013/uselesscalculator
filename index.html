@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Useless Calculator</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="description" content="Finally, mathematics that serves absolutely no purpose.">
+</head>
+<body>
+    <div class="bg-shape shape-1" aria-hidden="true"></div>
+    <div class="bg-shape shape-2" aria-hidden="true"></div>
+    <div class="bg-shape shape-3" aria-hidden="true"></div>
+
+    <main class="container">
+        <header class="hero">
+            <span class="microcopy top-microcopy">reviewed by absolutely nobody.</span>
+            <h1 class="title">USELESS<br>CALCULATOR</h1>
+            <p class="subtitle">Mathematics that serves absolutely no purpose.</p>
+        </header>
+
+        <section class="input-section glass-panel">
+            <div class="input-group">
+                <input type="number" id="user-input" placeholder="Enter a number..." aria-label="Number to calculate" min="0" step="any">
+                
+                <div class="custom-select" id="custom-unit-select">
+                    <div class="select-trigger" tabindex="0" role="combobox" aria-expanded="false" aria-haspopup="listbox" aria-label="Unit of measurement">
+                        <span class="selected-text">Centimeters (cm)</span>
+                        <svg class="chevron" viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <polyline points="6 9 12 15 18 9"></polyline>
+                        </svg>
+                    </div>
+                    
+                    <div class="select-options" role="listbox">
+                        <div class="optgroup-label" role="presentation">Length</div>
+                        <div class="option selected" role="option" aria-selected="true" data-value="0.01" data-type="length">Centimeters (cm)</div>
+                        <div class="option" role="option" aria-selected="false" data-value="1" data-type="length">Meters (m)</div>
+                        <div class="option" role="option" aria-selected="false" data-value="1000" data-type="length">Kilometers (km)</div>
+                        
+                        <div class="optgroup-label" role="presentation">Weight</div>
+                        <div class="option" role="option" aria-selected="false" data-value="1" data-type="weight">Kilograms (kg)</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div id="error-message" class="error-message" aria-live="polite"></div>
+
+            <button id="surprise-btn" class="btn primary-btn">
+                <span class="btn-emoji">🎲</span> SURPRISE ME
+            </button>
+            <p class="microcopy"></p>
+        </section>
+
+        <section id="result-section" class="result-section hidden glass-panel" aria-live="polite">
+            <div class="result-header">no one asked for this btw</div>
+            <div class="result-emoji" id="result-emoji">🍌</div>
+            <h2 class="result-title">YOU ARE...</h2>
+            <div class="result-value">
+                <span id="result-number">0</span>
+                <span id="result-unit-name">BANANAS</span>
+            </div>
+            <p id="result-message" class="result-message">Honestly, that's more bananas than expected.</p>
+            <div class="usefulness-meter">
+                <span>USEFULNESS : </span>
+                <span id="usefulness-value">0.0003%</span>
+            </div>
+        </section>
+
+        <section class="grid-section">
+            <h2 class="category-indicator" id="category-title">Length Measurements</h2>
+            <div id="cards-grid" class="cards-grid">
+                </div>
+        </section>
+
+        <section class="history-section glass-panel">
+            <div class="history-header">
+                <h2>Recent Calculations</h2>
+                <button id="clear-history-btn" class="btn text-btn">Clear</button>
+            </div>
+            <ul id="history-list" class="history-list">
+                </ul>
+            <p id="empty-history-msg" class="microcopy empty-history">Your calculator teacher would be proud of this clean slate.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Useless Calculator &copy; 2026</p>
+        <p class="microcopy">Please do not use this in an emergency.</p>
+        <p class="author-credit">Made By : ahmedosama2013b@gmail.com</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
