@@ -1,6 +1,6 @@
 # 🧮 Useless Calculator
 
-**Useless Calculator** is a lightweight, interactive web application designed to perform mathematically legal but practically pointless unit conversions. Measure yourself in bananas, penguins, or pizzas with zero practical purpose.
+**Useless Calculator** is a lightweight, interactive web application designed to perform mathematically legal but practically pointless unit conversions. you can measure anything in bananas, penguins, or pizzas with zero practical purpose.
 
 ## ✨ Features
 
